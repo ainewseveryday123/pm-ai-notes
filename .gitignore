@@ -1,0 +1,5 @@
+queue/
+sent/
+release.log
+*.py
+*.sh
